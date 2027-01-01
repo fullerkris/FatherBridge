@@ -1,0 +1,20 @@
+{
+  "name": "fatherbridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Hand off test tasks from OpenCode to named Grok Bots over MCP.",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "add-bot": "node src/add-bot.js",
+    "start": "node src/gateway.js",
+    "demo": "node examples/demo.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}

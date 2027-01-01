@@ -1,0 +1,7 @@
+node_modules/
+.fatherbridge/
+.env
+.env.*
+*.sqlite*
+*.log
+coverage/
